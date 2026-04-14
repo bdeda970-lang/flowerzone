@@ -1,0 +1,14 @@
+**Project: FlowerZone Boutique Admin Panel**
+
+**Database Name: flowerzone**
+
+**Recommended PHP Version 7.2 - 8.2**
+
+
+**Admin Login Details**
+
+Username: admin
+Password: admin (or your custom password)
+
+Project rebranded from PizzaZone to FlowerZone.
+

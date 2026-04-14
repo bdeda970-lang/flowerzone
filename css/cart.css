@@ -1,0 +1,216 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+   --primary: #8a9a5b;
+   --secondary: #d4a5a5;
+   --black: #2c3e50;
+   --white: #ffffff;
+   --light-bg: #faf9f6;
+   --light-color: #7f8c8d;
+   --border: 1px solid rgba(44, 62, 80, 0.1);
+   --box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+   --transition: all 0.4s ease;
+}
+
+* {
+   font-family: 'Inter', sans-serif;
+   margin: 0; padding: 0;
+   box-sizing: border-box;
+   outline: none; border: none;
+   text-decoration: none;
+}
+
+html {
+   font-size: 62.5%;
+   overflow-x: hidden;
+}
+
+body {
+   background: var(--light-bg);
+}
+
+.container {
+   max-width: 1400px;
+   margin: 0 auto;
+   padding: 4rem 9%;
+}
+
+.heading {
+   text-align: center;
+   font-size: 4.5rem;
+   color: var(--black);
+   margin-bottom: 5rem;
+   font-weight: 700;
+   letter-spacing: -0.1rem;
+}
+
+.shopping-cart table {
+   width: 100%;
+   background: var(--white);
+   border-radius: 2rem;
+   overflow: hidden;
+   box-shadow: var(--box-shadow);
+   border-collapse: collapse;
+}
+
+.shopping-cart table thead th {
+   background: var(--black);
+   color: var(--white);
+   font-size: 1.8rem;
+   padding: 2rem;
+   font-weight: 500;
+   text-align: center;
+}
+
+.shopping-cart table tr td {
+   padding: 2.5rem;
+   font-size: 1.7rem;
+   color: var(--black);
+   text-align: center;
+   border-bottom: var(--border);
+}
+
+.shopping-cart table img {
+   height: 10rem;
+   border-radius: 1rem;
+   object-fit: cover;
+}
+
+.shopping-cart table input[type="number"] {
+   border: var(--border);
+   padding: 1rem;
+   font-size: 1.6rem;
+   width: 8rem;
+   border-radius: 0.8rem;
+   text-align: center;
+}
+
+.shopping-cart table input[type="submit"] {
+   padding: 1rem 2rem;
+   background: var(--primary);
+   color: var(--white);
+   font-size: 1.4rem;
+   border-radius: 0.8rem;
+   cursor: pointer;
+   margin-left: 1rem;
+   transition: var(--transition);
+}
+
+.shopping-cart table input[type="submit"]:hover {
+   background: var(--black);
+}
+
+.shopping-cart .checkout-btn {
+   text-align: center;
+   margin-top: 4rem;
+   display: flex;
+   justify-content: center;
+   gap: 2rem;
+}
+
+.btn, .option-btn, .delete-btn {
+   display: inline-block;
+   padding: 1.5rem 4rem;
+   background: var(--black);
+   color: var(--white);
+   font-size: 1.6rem;
+   border-radius: 5rem;
+   cursor: pointer;
+   transition: var(--transition);
+   font-weight: 500;
+}
+
+.btn:hover, .option-btn:hover {
+   background: var(--primary);
+   transform: translateY(-3px);
+   box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.delete-btn {
+   background: #ff4d4d;
+   padding: 1.2rem 2.5rem;
+   font-size: 1.4rem;
+   margin: .5rem 0;
+}
+
+.delete-btn:hover {
+   background: var(--black);
+   color: var(--white);
+}
+
+/* Checkout Page Styles */
+.checkout-form form {
+   background: var(--white);
+   padding: 5rem;
+   border-radius: 2rem;
+   box-shadow: var(--box-shadow);
+   border: var(--border);
+}
+
+.checkout-form form .flex {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+   gap: 3rem;
+}
+
+.checkout-form form .inputBox span {
+   font-size: 1.6rem;
+   color: var(--light-color);
+   display: block;
+   margin-bottom: 1.2rem;
+}
+
+.checkout-form form .inputBox input,
+.checkout-form form .inputBox select {
+   width: 100%;
+   background: var(--light-bg);
+   padding: 1.5rem 2rem;
+   font-size: 1.6rem;
+   border-radius: 1.2rem;
+   border: var(--border);
+   color: var(--black);
+}
+
+.display-order {
+   background: var(--accent);
+   padding: 4rem;
+   border-radius: 2rem;
+   text-align: center;
+   margin-bottom: 4rem;
+}
+
+/* Order Success message */
+.order-message-container {
+   position: fixed;
+   top: 0; left: 0;
+   height: 100vh;
+   width: 100%;
+   background: rgba(44, 62, 80, 0.95);
+   backdrop-filter: blur(10px);
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   z-index: 2000;
+   padding: 2rem;
+}
+
+.message-container {
+   background: var(--white);
+   width: 60rem;
+   padding: 5rem;
+   border-radius: 3rem;
+   text-align: center;
+   box-shadow: 0 30px 60px rgba(0,0,0,0.3);
+}
+
+.message-container h3 {
+   font-size: 3rem;
+   color: var(--black);
+   margin-bottom: 3rem;
+}
+
+@media (max-width: 768px) {
+   .container { padding: 2rem; }
+   .shopping-cart table { display: block; overflow-x: auto; }
+   .checkout-form form { padding: 3rem; }
+}
